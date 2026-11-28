@@ -3,3 +3,5 @@
 - [x] Add typed placeholder content and all seven portfolio sections.
 - [x] Implement desktop/mobile navigation, progress and contact footer.
 - [x] Verify desktop/mobile scene, navigation, sections and tests.
+- [x] Simplify every section to the plain text-entry style.
+- [ ] Remove the Technical skills section and its navigation entry.

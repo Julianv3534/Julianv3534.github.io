@@ -14,7 +14,7 @@ export const portfolio: Portfolio = raw;
 export const sections = [
   { id: 'home', label: 'HOME' }, { id: 'experience', label: 'EXP' },
   { id: 'education', label: 'EDU' }, { id: 'certificates', label: 'CERT' },
-  { id: 'achievements', label: 'ACH' }, { id: 'skills', label: 'SKILLS' },
+  { id: 'achievements', label: 'ACH' },
   { id: 'opensource', label: 'OSS' }, { id: 'projects', label: 'PROJECTS' },
 ];
 export function scrollProgress(scroll: number, height: number, viewport: number) {

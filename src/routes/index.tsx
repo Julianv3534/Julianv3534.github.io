@@ -76,9 +76,6 @@ function PortfolioPage() {
       <Section id="achievements" title="Achievements">
         <div className="entries">{portfolio.achievements.map((entry) => <article className="entry" key={entry.title}><div className="entry-top"><div><h3>{entry.title}</h3><span className="company">{entry.event}</span></div><span className="period">{entry.year}</span></div><p className="description">{entry.description}</p></article>)}</div>
       </Section>
-      <Section id="skills" title="Technical skills">
-        <div className="entries">{portfolio.skills.map((group) => <article className="entry" key={group.category}><h3>{group.category}</h3><Tags items={group.items} /></article>)}</div>
-      </Section>
       <Section id="opensource" title="Open source">
         <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div></div><p className="description">{entry.description}</p></a>)}</div>
       </Section>

@@ -2,8 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 
 describe('Portfolio navigation and content rules', () => {
-  it('includes home and all seven required portfolio destinations', () => {
-    expect(sections.map((s) => s.id)).toEqual(['home', 'experience', 'education', 'certificates', 'achievements', 'skills', 'opensource', 'projects']);
+  it('includes home and all six required portfolio destinations', () => {
+    expect(sections.map((s) => s.id)).toEqual(['home', 'experience', 'education', 'certificates', 'achievements', 'opensource', 'projects']);
   });
   it('keeps technical skills category-based, without percentage scores', () => {
     expect(portfolio.skills.map((s) => s.category)).toEqual(['Languages', 'Frontend / Backend', 'Blockchain', 'Cybersecurity', 'Databases', 'Embedded', 'Tools']);
