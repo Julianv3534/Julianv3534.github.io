@@ -1,6 +1,6 @@
 # Retro Portfolio — Julian Vazquez
 
-My personal portfolio: a minimalist résumé with a retro CRT aesthetic, an animated 3D wireframe landscape, and custom pixel art.
+My personal portfolio: a minimalist portfolio with a retro CRT aesthetic, an animated 3D wireframe landscape, and custom pixel art.
 
 ## Stack
 
@@ -19,7 +19,7 @@ Run tests with `bun run test` and create a production build with `bun run build`
 
 ## Edit content
 
-Résumé entries and contact links live in `src/content/portfolio.json`, with types in `src/content/portfolio.ts`. The page layout is in `src/routes/index.tsx`, and theme styles are in `src/styles.css`.
+Portfolio entries and contact links live in `src/content/portfolio.json`, with types in `src/content/portfolio.ts`. The page layout is in `src/routes/index.tsx`, and theme styles are in `src/styles.css`.
 
 ## Contact
 
