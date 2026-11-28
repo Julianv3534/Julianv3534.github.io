@@ -6,8 +6,20 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 export function createWireframeScene(host: HTMLElement, onFailure: () => void) {
   const mobile = host.clientWidth < 700;
   const css = getComputedStyle(document.documentElement);
-  const color = new THREE.Color(css.getPropertyValue('--scene-line').trim());
-  const background = new THREE.Color(css.getPropertyValue('--scene-background').trim());
+  // Three.js cannot parse OKLCH; let the browser resolve design tokens to sRGB.
+  const tokenColor = (name: string) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = 1;
+    canvas.height = 1;
+    const context = canvas.getContext('2d');
+    if (!context) throw new Error('Color conversion unavailable');
+    context.fillStyle = css.getPropertyValue(name).trim();
+    context.fillRect(0, 0, 1, 1);
+    const pixel = context.getImageData(0, 0, 1, 1).data;
+    return new THREE.Color().setRGB((pixel[0] ?? 0) / 255, (pixel[1] ?? 0) / 255, (pixel[2] ?? 0) / 255, THREE.SRGBColorSpace);
+  };
+  const color = tokenColor('--scene-line');
+  const background = tokenColor('--scene-background');
   const scene = new THREE.Scene();
   scene.background = background;
   scene.fog = new THREE.FogExp2(background, 0.008);
