@@ -5,8 +5,20 @@ describe('Portfolio navigation and content rules', () => {
   it('includes home and all six required portfolio destinations', () => {
     expect(sections.map((s) => s.id)).toEqual(['home', 'experience', 'education', 'certificates', 'achievements', 'opensource', 'projects']);
   });
+  it('uses the real experience from Julian’s CV', () => {
+    expect(portfolio.experience).toHaveLength(1);
+    expect(portfolio.experience[0]).toMatchObject({ company: 'Bitfinding', role: 'Blockchain Security Analyst Trainee', period: 'JAN 2026 — JUN 2026' });
+  });
+  it('uses the real education and certificates from Julian’s CV', () => {
+    expect(portfolio.education[0]).toMatchObject({ institution: 'Universidad Argentina de la Empresa (UADE)', period: 'MAR 2023 — FEB 2028' });
+    expect(portfolio.certificates.map((certificate) => certificate.name)).toEqual(['Cambridge First Certificate', 'CCNA1: Introduction to Networks']);
+  });
+  it('links every open-source contribution and project to its real repository', () => {
+    expect(portfolio.opensource.map((entry) => entry.url)).toEqual(['https://github.com/SunWeb3Sec/DeFiHackLabs', 'https://github.com/BitFinding/multiplexer']);
+    expect(portfolio.projects.map((project) => project.url)).toEqual(['https://github.com/Julianv3534/rust-state-machine', 'https://github.com/Julianv3534/LC3-VM-Rust']);
+  });
   it('keeps technical skills category-based, without percentage scores', () => {
-    expect(portfolio.skills.map((s) => s.category)).toEqual(['Languages', 'Frontend / Backend', 'Blockchain', 'Cybersecurity', 'Databases', 'Embedded', 'Tools']);
+    expect(portfolio.skills.map((s) => s.category)).toEqual(['Languages', 'Development', 'AI', 'Monitoring']);
     expect(portfolio.skills.every((s) => s.items.every((item) => typeof item === 'string') && !('percentage' in s))).toBe(true);
   });
   it('normalizes scroll progress to zero through one', () => {

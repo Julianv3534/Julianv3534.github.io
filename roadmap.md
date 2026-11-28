@@ -5,3 +5,4 @@
 - [x] Verify desktop/mobile scene, navigation, sections and tests.
 - [x] Simplify every section to the plain text-entry style.
 - [x] Remove the Technical skills section and its navigation entry.
+- [ ] Replace all sample portfolio content with Julian’s CV and verify the result.
