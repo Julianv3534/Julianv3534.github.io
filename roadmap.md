@@ -15,3 +15,4 @@
 - [x] Remove the clippyjs agent and restore the small Clippy photo as a footer Easter egg.
 - [x] Copy the existing repository’s spec and wireframe into this project.
 - [ ] Rename the old repository on GitHub, then rename the Lovable repository to retro-portfolio (waits on Julian’s GitHub rename).
+- [x] Create a short portfolio README for delivery through the connected GitHub sync.
