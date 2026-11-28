@@ -7,10 +7,10 @@ import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
-    { title: 'Julian V. — Developer Portfolio' },
-    { name: 'description', content: 'Explore Julian V.’s developer portfolio: experience, technical skills, open-source work and projects in an immersive wireframe world.' },
-    { property: 'og:title', content: 'Julian V. — Developer Portfolio' },
-    { property: 'og:description', content: 'Code, craft and curiosity. Explore experience, open-source work and selected projects.' },
+    { title: 'Julian Vazquez — Software Engineer' },
+    { name: 'description', content: 'Explore Julian Vazquez’s software engineering experience, education, open-source contributions and Rust projects.' },
+    { property: 'og:title', content: 'Julian Vazquez — Software Engineer' },
+    { property: 'og:description', content: 'Software engineering, blockchain security, open-source contributions and systems projects.' },
     { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
   ] }),
   component: PortfolioPage,
@@ -74,13 +74,18 @@ function PortfolioPage() {
         <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
       </Section>
       <Section id="certificates" title="Certificates">
-        <div className="entries">{portfolio.certificates.map((entry) => <article className="entry" key={entry.code}><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.issuer}</span></div><span className="period">{entry.date}</span></div></article>)}</div>
+        <div className="entries">{portfolio.certificates.map((entry) => {
+          const content = <><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.issuer}</span></div><span className="period">{entry.date}</span></div></>;
+          return entry.url
+            ? <a className="entry entry-link" key={entry.code} href={entry.url} target="_blank" rel="noopener noreferrer">{content}</a>
+            : <article className="entry" key={entry.code}>{content}</article>;
+        })}</div>
       </Section>
       <Section id="achievements" title="Achievements">
-        <div className="entries">{portfolio.achievements.map((entry) => <article className="entry" key={entry.title}><div className="entry-top"><div><h3>{entry.title}</h3><span className="company">{entry.event}</span></div><span className="period">{entry.year}</span></div><p className="description">{entry.description}</p></article>)}</div>
+        <div className="entries">{portfolio.achievements.map((entry) => <a className="entry entry-link" key={entry.title} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.title}</h3><span className="company">{entry.event}</span></div><span className="period">{entry.year}</span></div><p className="description">{entry.description}</p></a>)}</div>
       </Section>
       <Section id="opensource" title={'Open source contributions\n\n'}>
-        <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div></div><p className="description">{entry.description}</p></a>)}</div>
+        <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.description}</p></a>)}</div>
       </Section>
       <Section id="projects" title="My projects">
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>

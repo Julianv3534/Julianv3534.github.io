@@ -1,13 +1,103 @@
 {
-  "profile": {"name":"JULIAN V.","identity":"Developer. Builder. Problem solver.","email":"julianv3534@gmail.com","github":"https://github.com/Julianv3534","twitter":"https://x.com/Julo_vazquez"},
-  "experience":[
-    {"company":"Atlas Labs","role":"Full-stack Developer","period":"2024 — PRESENT","summary":"Building thoughtful digital products from the first idea to the final deployment.","details":["Developed accessible, high-performance web applications.","Connected product interfaces with reliable APIs and data systems."],"technologies":["TypeScript","React","Node.js","PostgreSQL"]},
-    {"company":"Independent","role":"Software Developer","period":"2022 — 2024","summary":"Turning complex problems into simple, useful software.","details":["Delivered end-to-end applications for small teams.","Explored blockchain systems, security and creative coding."],"technologies":["JavaScript","Python","Solidity","Git"]}
+  "profile": {
+    "name": "JULIAN VAZQUEZ",
+    "identity": "Software engineer focused on reliable, performance-oriented systems.",
+    "email": "julianv3534@gmail.com",
+    "github": "https://github.com/Julianv3534",
+    "twitter": "https://x.com/Julo_vazquez"
+  },
+  "experience": [
+    {
+      "company": "Bitfinding",
+      "role": "Blockchain Security Analyst Trainee",
+      "period": "JAN 2026 — JUN 2026",
+      "summary": "Blockchain analysis and hands-on development of cybersecurity and blockchain tools.",
+      "details": [
+        "Analyzed blockchain systems and security incidents.",
+        "Developed programs in Rust and TypeScript.",
+        "Helped build cybersecurity and blockchain tools."
+      ],
+      "technologies": ["Rust", "TypeScript", "Blockchain security"]
+    }
   ],
-  "education":[{"institution":"University of Technology","degree":"B.Sc. in Computer Science","period":"2020 — 2024","status":"COMPLETED","areas":["Software engineering","Algorithms & data structures","Computer networks"]}],
-  "certificates":[{"name":"Cloud Developer","issuer":"Cloud Academy","date":"2024","code":"CRED_001"},{"name":"Foundations of Cybersecurity","issuer":"Security Institute","date":"2023","code":"CRED_002"},{"name":"Blockchain Development","issuer":"Web3 Academy","date":"2023","code":"CRED_003"}],
-  "achievements":[{"title":"Hackathon Finalist","event":"Regional Innovation Challenge","year":"2024","description":"Prototyped an open-source solution with a multidisciplinary team."},{"title":"Open-source Contributor","event":"Community Projects","year":"2023","description":"Contributed fixes, documentation and developer tooling."}],
-  "skills":[{"category":"Languages","items":["TypeScript","JavaScript","Python","Rust","Solidity"]},{"category":"Frontend / Backend","items":["React","Next.js","Node.js","REST APIs"]},{"category":"Blockchain","items":["Ethereum","Smart contracts","Hardhat","Web3.js"]},{"category":"Cybersecurity","items":["Network security","OWASP","Linux"]},{"category":"Databases","items":["PostgreSQL","MongoDB","Redis"]},{"category":"Embedded","items":["Arduino","ESP32","IoT"]},{"category":"Tools","items":["Git","Docker","Figma","CI/CD"]}],
-  "opensource":[{"name":"retro-portfolio","description":"An immersive developer portfolio at the intersection of code and creative exploration.","languages":["TypeScript","Three.js"],"url":"https://github.com/Julianv3534/retro-portfolio"},{"name":"Developer utilities","description":"A collection of small experiments, useful tools and open-source contributions.","languages":["Python","JavaScript"],"url":"https://github.com/Julianv3534"}],
-  "projects":[{"name":"Nexus Dashboard","type":"FULL-STACK APPLICATION","description":"A real-time workspace for turning complex data into clear decisions.","technologies":["React","TypeScript","PostgreSQL"],"url":"https://github.com/Julianv3534","visual":"dashboard"},{"name":"Chain Explorer","type":"WEB3 EXPERIMENT","description":"An accessible window into transactions, contracts and on-chain activity.","technologies":["Solidity","Ethereum","Node.js"],"url":"https://github.com/Julianv3534","visual":"chain"},{"name":"Signal Protocol","type":"DEVELOPER TOOL","description":"A lightweight toolkit for monitoring systems and tracing the unexpected.","technologies":["Python","Docker","Linux"],"url":"https://github.com/Julianv3534","visual":"signal"}]
+  "education": [
+    {
+      "institution": "Universidad Argentina de la Empresa (UADE)",
+      "degree": "Bachelor’s Degree in Computer Engineering",
+      "period": "MAR 2023 — FEB 2028",
+      "status": "IN PROGRESS",
+      "areas": ["Operating Systems", "Algorithms & Data Structures III"]
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Cambridge First Certificate",
+      "issuer": "Cambridge English · CEFR Level B2",
+      "date": "NOV 2023",
+      "code": "cambridge-first-b2"
+    },
+    {
+      "name": "CCNA1: Introduction to Networks",
+      "issuer": "Cisco · Networking and security fundamentals",
+      "date": "JUL 2026",
+      "code": "cisco-ccna1",
+      "url": "https://www.credly.com/badges/9b99d4b0-6fe0-4ca9-9663-d72263029ea3/linked_in?t=tjxd8x"
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Avalanche Blockchain Bounty Winner",
+      "event": "Aleph Hackathon",
+      "year": "MAR 2026",
+      "description": "Won a $200 bounty for Terra Genesis, a decentralized biotech platform built with JavaScript and Python.",
+      "url": "https://github.com/biotexturas/terra-genesis"
+    },
+    {
+      "title": "Semifinalist · Best Video Mention",
+      "event": "Airbus · Fly Your Ideas Challenge",
+      "year": "APR — JUN 2026",
+      "description": "Reached the semifinals among 1,000 international teams, building with TypeScript, C and Python.",
+      "url": "https://github.com/edg2411/sentinel"
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Rust", "TypeScript", "Python", "Java"] },
+    { "category": "Development", "items": ["Git", "GitHub", "Docker", "Linux", "Node.js", "npm"] },
+    { "category": "AI", "items": ["Claude", "OpenCode", "Agents", "MCP", "Cursor", "Lovable"] },
+    { "category": "Monitoring", "items": ["Testnets", "GitHub Actions"] }
+  ],
+  "opensource": [
+    {
+      "name": "DeFiHackLabs",
+      "period": "FEB 2025",
+      "description": "Reproduced the Paribus DeFi exploit and analyzed the incident using Foundry and Solidity.",
+      "languages": ["Foundry", "Solidity"],
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs"
+    },
+    {
+      "name": "Multiplexer",
+      "period": "MAR 2025",
+      "description": "Contributed to a flexible smart contract system for executing complex transaction sequences, with Rust development and debugging.",
+      "languages": ["Rust", "Smart contracts"],
+      "url": "https://github.com/BitFinding/multiplexer"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Rust State Machine",
+      "type": "BLOCKCHAIN SYSTEMS",
+      "description": "A simple blockchain-style state machine built in Rust.",
+      "technologies": ["Rust", "State machines"],
+      "url": "https://github.com/Julianv3534/rust-state-machine",
+      "visual": "chain"
+    },
+    {
+      "name": "LC3 VM Machine",
+      "type": "VIRTUAL MACHINE",
+      "description": "A small LC-3 virtual machine implemented in Rust.",
+      "technologies": ["Rust", "Virtual machines"],
+      "url": "https://github.com/Julianv3534/LC3-VM-Rust",
+      "visual": "signal"
+    }
+  ]
 }
