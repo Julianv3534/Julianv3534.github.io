@@ -52,11 +52,10 @@ function PortfolioPage() {
   return <>
     <header className="site-header">
       <div className="nav-shell">
-        <a href="#home" className="logo" aria-label="Julian V. home"><span className="logo-brackets">[</span> JV<span className="logo-brackets"> ]</span><span> _</span></a>
+        <a href="#home" className="logo" aria-label="Julian V. home"><span className="logo-mark" /></a>
         <nav id="portfolio-nav" aria-label="Main navigation" className={`nav-links ${menuOpen ? 'open' : ''}`}>
           {sections.map((section) => <a key={section.id} href={`#${section.id}`} className={active === section.id ? 'active' : ''} aria-current={active === section.id ? 'location' : undefined} onClick={() => setMenuOpen(false)}>{section.label}</a>)}
         </nav>
-        <div className="system-status"><span className="status-dot" />SYSTEM ONLINE</div>
         <Button id="menu-toggle" variant="ghost" size="icon" className="mobile-toggle" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} aria-controls="portfolio-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</Button>
       </div>
     </header>
