@@ -22,7 +22,7 @@ export function ClippyAgent() {
       const visible = !mobile && rect.bottom > 80 && rect.top < window.innerHeight - 40;
 
       if (!visible) {
-        if (shown) agent.hide(true);
+        if (shown) agent.hide(true, () => {});
         shown = false;
         return;
       }
@@ -49,13 +49,13 @@ export function ClippyAgent() {
       centered = true;
       const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const target = clippyContactTarget(window.innerWidth, window.innerHeight);
-      agent._el.dataset.state = 'contact';
+      agent._el.dataset['state'] = 'contact';
       agent._el.setAttribute('aria-label', 'Clippy says hello');
       contact.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'center' });
       agent.stop();
       agent.show(true);
       agent.moveTo(target.x, target.y, reducedMotion ? 0 : 850);
-      agent.speak("It looks like you're building something. Need a hand?");
+      agent.speak("It looks like you're building something. Need a hand?", false);
     };
 
     const onKeyDown = (event: KeyboardEvent) => {
@@ -77,7 +77,7 @@ export function ClippyAgent() {
           return;
         }
         agent._el.className = 'clippy-agent';
-        agent._el.dataset.state = 'peeking';
+        agent._el.dataset['state'] = 'peeking';
         agent._el.setAttribute('role', 'button');
         agent._el.setAttribute('tabindex', '0');
         agent._el.setAttribute('aria-label', 'Bring Clippy to Contact');
