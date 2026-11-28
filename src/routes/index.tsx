@@ -5,6 +5,8 @@ import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 import walkerSprite from '@/assets/walker-sprite-sheet.png.asset.json';
+import julianCharacter from '@/assets/julian-bitfinding.png.asset.json';
+import clippyCharacter from '@/assets/clippy.png.asset.json';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -70,10 +72,16 @@ function PortfolioPage() {
         <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><span>Scroll down</span><ArrowDown size={17} /></a></div>
       </section>
       <Section id="experience" title="Experience">
+        <div className="character-layout">
         <div className="entries">{portfolio.experience.map((entry) => <article className="entry" key={entry.company}><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
+        <img className="section-character julian-character" src={julianCharacter.url} alt="Pixel-art Julian holding a Rubik’s cube" width={506} height={1264} />
+        </div>
       </Section>
       <Section id="education" title="Education">
+        <div className="character-layout">
         <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
+        <img className="section-character clippy-character" src={clippyCharacter.url} alt="Clippy with a yellow notepad" width={1108} height={1118} loading="lazy" />
+        </div>
       </Section>
       <Section id="certificates" title="Certificates">
         <div className="entries">{portfolio.certificates.map((entry) => {

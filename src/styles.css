@@ -83,6 +83,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section h2 { font-size: 32px; font-weight: 500; margin: 0; color: var(--foreground); }
 .entry { padding-bottom: 50px; }
 .entry:last-child { padding-bottom: 0; }
+.character-layout { position: relative; padding-right: 170px; min-height: 200px; }
+.section-character { position: absolute; right: 0; top: 48px; object-fit: contain; }
+.julian-character { width: 88px; height: 220px; image-rendering: pixelated; }
+.clippy-character { width: 116px; height: 118px; top: 35px; }
 .entry-link { display: block; transition: color 150ms; }
 .entry-link:hover { color: var(--primary); }
 .entry-top { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
@@ -119,6 +123,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .entry-top { flex-direction: column; gap: 10px; }
   .entry h3 { font-size: 16px; }
   .entry { padding-bottom: 38px; }
+   .character-layout { padding-right: 0; min-height: 0; }
+   .section-character { position: static; display: block; margin: 28px 0 0 auto; }
+   .julian-character { width: 72px; height: 180px; }
+   .clippy-character { width: 96px; height: 98px; }
   .footer { padding: 40px 24px 25px; }
   .contact-row { align-items: start; flex-direction: column; } .footer h2 { font-size: 23px; }
 }

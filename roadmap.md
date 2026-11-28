@@ -9,3 +9,4 @@
 - [x] Add a Contact section with Email, GitHub and X above the terminal.
 - [x] Remove the bash terminal window from above the footer.
 - [x] Add sprite-sheet walking machinery with placeholder pixel figure.
+- [x] Place the uploaded Julian character beside Experience and Clippy beside Education; verify desktop and mobile.
