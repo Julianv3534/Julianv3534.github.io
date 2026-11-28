@@ -63,7 +63,7 @@ function PortfolioPage() {
       <section className="hero" id="home">
         <HeroScene />
         <div className="hero-copy"><p className="hero-identity">{portfolio.profile.identity}</p></div>
-        <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><ArrowDown size={17} /></a></div>
+        <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><span>Scroll down</span><ArrowDown size={17} /></a></div>
       </section>
       <Section id="experience" title="Experience">
         <div className="timeline">{portfolio.experience.map((entry) => <article className="timeline-entry" key={entry.company}><span className="timeline-node" /><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
