@@ -112,17 +112,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .hero-copy { padding-top: 155px; }
   .hero-identity { font-size: 11px; margin-top: 20px; }
   .hero-bottom { left: 20px; right: 20px; bottom: 30px; justify-content: center; }
-  .scroll-rail { display: none; }
   .section { padding: 56px 24px; } .section h2 { font-size: 25px; }
   .section-heading { gap: 13px; margin-bottom: 30px; }
   .entry-top { flex-direction: column; gap: 10px; }
-  .entry-top h3 { font-size: 16px; }
-  .credential-grid, .project-grid { grid-template-columns: 1fr; } .credential { min-height: 165px; }
-  .skills-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 20px; }
-  .skill-items { font-size: 11px; gap: 7px 12px; } .achievement { grid-template-columns: 25px 1fr; gap: 13px; }
-  .achievement > .period { grid-column: 2; } .repo { gap: 12px; grid-template-columns: 22px 1fr 16px; }
-  .repo h3 { font-size: 14px; } .repo-languages { flex-wrap: wrap; }
-  .project-art { height: 190px; } .footer { padding: 40px 24px 25px; }
+  .entry h3 { font-size: 16px; }
+  .entry { padding-bottom: 38px; }
+  .footer { padding: 40px 24px 25px; }
   .contact-row { align-items: start; flex-direction: column; } .footer h2 { font-size: 23px; }
   .footer-end { flex-direction: column; gap: 15px; }
 }
