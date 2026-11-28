@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useEffect, useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUp, ArrowUpRight, Award, Blocks, Check, Code2, GitBranch, Github, Mail, Menu, Network, Terminal, Trophy, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, ArrowUpRight, Award, Blocks, Check, GitBranch, Github, Mail, Menu, Network, Trophy, Wrench, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
@@ -19,10 +19,9 @@ export const Route = createFileRoute('/')({
 function Tags({ items }: { items: string[] }) {
   return <div className="tags">{items.map((item) => <span className="tag" key={item}>{item}</span>)}</div>;
 }
-function Section({ id, number, title, module, children, sample = false }: { id: string; number: string; title: string; module: string; children: ReactNode; sample?: boolean }) {
+function Section({ id, title, children }: { id: string; title: string; children: ReactNode }) {
   return <section id={id} className="section">
-    <div className="access-line"><span>&gt;</span> ACCESSING {module}... <span>[ OK ]</span></div>
-    <div className="section-heading"><span className="section-number">/{number}</span><h2>{title}</h2><div className="heading-line" />{sample && <span className="sample-label">SAMPLE DATA</span>}</div>
+    <div className="section-heading"><h2>{title}</h2><div className="heading-line" /></div>
     {children}
   </section>;
 }
@@ -65,30 +64,30 @@ function PortfolioPage() {
       <section className="hero" id="home">
         <HeroScene />
         <div className="hero-copy"><p className="hero-identity">{portfolio.profile.identity}</p></div>
-        <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience">[ SCROLL TO EXPLORE ]<ArrowDown size={17} /></a></div>
+        <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><ArrowDown size={17} /></a></div>
       </section>
-      <Section id="experience" number="01" title="Experience" module="EXPERIENCE_LOG" sample>
+      <Section id="experience" title="Experience">
         <div className="timeline">{portfolio.experience.map((entry) => <article className="timeline-entry" key={entry.company}><span className="timeline-node" /><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
       </Section>
-      <Section id="education" number="02" title="Education" module="EDUCATION_RECORDS">
+      <Section id="education" title="Education">
         {portfolio.education.map((entry) => <article className="education-entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}
       </Section>
-      <Section id="certificates" number="03" title="Certificates" module="CREDENTIAL_VAULT">
-        <div className="credential-grid">{portfolio.certificates.map((entry) => <article className="credential" key={entry.code}><Award className="credential-icon" size={25} /><span className="credential-code">{entry.code}</span><h3>{entry.name}</h3><p>{entry.issuer}</p><div className="credential-bottom"><span>ISSUED {entry.date}</span><span><Check size={10} className="inline" /> COMPLETED</span></div></article>)}</div>
+      <Section id="certificates" title="Certificates">
+        <div className="credential-grid">{portfolio.certificates.map((entry) => <article className="credential" key={entry.code}><Award className="credential-icon" size={25} /><h3>{entry.name}</h3><p>{entry.issuer}</p><div className="credential-bottom"><span>Issued {entry.date}</span><span><Check size={10} className="inline" /> Completed</span></div></article>)}</div>
       </Section>
-      <Section id="achievements" number="04" title="Achievements" module="ACHIEVEMENT_INDEX">
+      <Section id="achievements" title="Achievements">
         {portfolio.achievements.map((entry) => <article className="achievement" key={entry.title}><Trophy size={23} /><div><h3>{entry.title}</h3><p className="company">{entry.event}</p><p className="description">{entry.description}</p></div><span className="period">{entry.year}</span></article>)}
       </Section>
-      <Section id="skills" number="05" title="Technical skills" module="SKILL_MATRIX">
-        <div className="skills-grid">{portfolio.skills.map((group) => <article className="skill-group" key={group.category}><h3>&gt; {group.category.toUpperCase()}</h3><div className="skill-items">{group.items.map((item) => <span key={item}>{item}</span>)}</div></article>)}</div>
+      <Section id="skills" title="Technical skills">
+        <div className="skills-grid">{portfolio.skills.map((group) => <article className="skill-group" key={group.category}><h3>{group.category}</h3><div className="skill-items">{group.items.map((item) => <span key={item}>{item}</span>)}</div></article>)}</div>
       </Section>
-      <Section id="opensource" number="06" title="Open source" module="PUBLIC_REPOSITORIES">
-        {portfolio.opensource.map((entry) => <a className="repo" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><GitBranch size={22} /><div><h3>~/ {entry.name}</h3><p className="description">{entry.description}</p><div className="repo-languages">{entry.languages.map((language) => <span key={language}>{language}</span>)}</div></div><ArrowUpRight size={17} /></a>)}
+      <Section id="opensource" title="Open source">
+        {portfolio.opensource.map((entry) => <a className="repo" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><GitBranch size={22} /><div><h3>{entry.name}</h3><p className="description">{entry.description}</p><div className="repo-languages">{entry.languages.map((language) => <span key={language}>{language}</span>)}</div></div><ArrowUpRight size={17} /></a>)}
       </Section>
-      <Section id="projects" number="07" title="Selected projects" module="PROJECT_DIRECTORY">
-        <div className="project-grid">{portfolio.projects.map((project, i) => <a href={project.url} target="_blank" rel="noopener noreferrer" className="project" key={project.name}><div className={`project-art ${project.visual}`}><span className="art-index">PROJECT_00{i + 1}</span>{project.visual === 'dashboard' ? <Blocks /> : project.visual === 'chain' ? <Network /> : <Terminal />}<span className="art-label">{project.visual.toUpperCase()} / BUILD_01</span></div><div className="project-body"><p className="project-type">{project.type}</p><div className="project-title"><h3>{project.name}</h3><ArrowUpRight size={16} /></div><p className="description">{project.description}</p><Tags items={project.technologies} /></div></a>)}</div>
+      <Section id="projects" title="Selected projects">
+        <div className="project-grid">{portfolio.projects.map((project) => <a href={project.url} target="_blank" rel="noopener noreferrer" className="project" key={project.name}><div className={`project-art ${project.visual}`}>{project.visual === 'dashboard' ? <Blocks /> : project.visual === 'chain' ? <Network /> : <Wrench />}</div><div className="project-body"><p className="project-type">{project.type}</p><div className="project-title"><h3>{project.name}</h3><ArrowUpRight size={16} /></div><p className="description">{project.description}</p><Tags items={project.technologies} /></div></a>)}</div>
       </Section>
     </main>
-    <footer className="footer"><div className="access-line"><span>&gt;</span> OPENING COMMUNICATION_CHANNEL...</div><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div><div className="footer-end"><span className="footer-command">&gt; sudo rm -rf / --no-preserve-root<span className="text-primary"> _</span></span><span>© 2026 JULIAN V. / END OF SESSION <Code2 size={11} className="inline" /></span></div></footer>
+    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div><div className="footer-end"><span>© 2026 {portfolio.profile.name}</span></div></footer>
   </>;
 }
