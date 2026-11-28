@@ -10,3 +10,4 @@
 - [x] Remove the bash terminal window from above the footer.
 - [x] Add sprite-sheet walking machinery with placeholder pixel figure.
 - [x] Place the uploaded Julian character beside Experience and Clippy beside Education; verify desktop and mobile.
+- [ ] Replace the static footer Clippy with the animated clippyjs agent, peeking from the footer and moving to Contact when touched.
