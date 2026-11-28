@@ -8,3 +8,4 @@
 - [x] Replace all sample portfolio content with Julian’s CV and verify the result.
 - [x] Add a Contact section with Email, GitHub and X above the terminal.
 - [x] Remove the bash terminal window from above the footer.
+- [x] Add sprite-sheet walking machinery with placeholder pixel figure.
