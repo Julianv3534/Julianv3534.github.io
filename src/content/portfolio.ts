@@ -16,6 +16,7 @@ export const sections = [
   { id: 'education', label: 'EDU' }, { id: 'certificates', label: 'CERT' },
   { id: 'achievements', label: 'ACH' },
   { id: 'opensource', label: 'OSS' }, { id: 'projects', label: 'PROJECTS' },
+  { id: 'contact', label: 'CONTACT' },
 ];
 export function scrollProgress(scroll: number, height: number, viewport: number) {
   return Math.max(0, Math.min(1, scroll / Math.max(1, height - viewport)));

@@ -90,6 +90,13 @@ function PortfolioPage() {
       <Section id="projects" title="My projects">
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
       </Section>
+      <Section id="contact" title="Contact">
+        <div className="entries">
+          <a className="entry entry-link" href={`mailto:${portfolio.profile.email}`}><div className="entry-top"><div><h3>Email</h3><span className="company">{portfolio.profile.email}</span></div></div></a>
+          <a className="entry entry-link" href={portfolio.profile.github} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>GitHub</h3><span className="company">{portfolio.profile.github.replace('https://', '')}</span></div></div></a>
+          <a className="entry entry-link" href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>X</h3><span className="company">{portfolio.profile.twitter.replace('https://', '')}</span></div></div></a>
+        </div>
+      </Section>
       <div className="terminal" role="img" aria-label="Bash terminal running sudo rm -rf /">
         <div className="terminal-bar"><span /><span /><span /><p>bash</p></div>
         <pre className="terminal-body"><span className="terminal-prompt">julian@portfolio:~$</span> sudo rm -rf /<span className="terminal-cursor" /></pre>
