@@ -1,0 +1,227 @@
+{
+  "source": "Design specification and reference PNG, not an existing runnable website",
+  "route": "/",
+  "source_interactions": "not applicable",
+  "checks": [
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "scene-initial",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-scene-initial.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "scene-scroll",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-scene-scroll.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "experience",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-experience.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "education",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-education.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "certificates",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-certificates.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "achievements",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-achievements.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "skills",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-skills.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "opensource",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-opensource.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "projects",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-projects.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "footer",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-footer.png"
+    },
+    {
+      "viewport": "desktop",
+      "route": "/",
+      "trigger": "fallback",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/desktop-fallback.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "scene-initial",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-scene-initial.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "scene-scroll",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-scene-scroll.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "experience",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-experience.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "education",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-education.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "certificates",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-certificates.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "achievements",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-achievements.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "skills",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-skills.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "opensource",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-opensource.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "projects",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-projects.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "footer",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-footer.png"
+    },
+    {
+      "viewport": "phone",
+      "route": "/",
+      "trigger": "fallback",
+      "expected": "Scene or content visible; footer contact and return links work; reference image on WebGL failure",
+      "observed": "Verified in browser",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio-final/phone-fallback.png"
+    },
+    {
+      "viewport": "phone",
+      "trigger": "Open navigation \u2192 Skills",
+      "expected": "Eight navigation links and destination scroll; menu closes",
+      "observed": "Passed",
+      "status": "passed",
+      "screenshot": "/tmp/browser/portfolio/mobile-menu.png"
+    },
+    {
+      "viewport": "phone",
+      "trigger": "Menu \u2192 Escape",
+      "expected": "Menu closes and focus returns to toggle",
+      "observed": "Passed",
+      "status": "passed"
+    },
+    {
+      "viewport": "desktop",
+      "trigger": "EXP navigation; Return to top",
+      "expected": "Experience active; return to scrollY zero",
+      "observed": "Passed",
+      "status": "passed"
+    }
+  ]
+}

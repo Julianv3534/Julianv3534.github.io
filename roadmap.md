@@ -1,5 +1,5 @@
 # Portfolio implementation
-- [ ] Implement the specification’s theme, wireframe scene and fallback.
-- [ ] Add typed placeholder content and all seven portfolio sections.
-- [ ] Implement desktop/mobile navigation, progress and contact footer.
-- [ ] Verify desktop/mobile scene, navigation, sections and tests.
+- [x] Implement the specification’s theme, wireframe scene and fallback.
+- [x] Add typed placeholder content and all seven portfolio sections.
+- [x] Implement desktop/mobile navigation, progress and contact footer.
+- [x] Verify desktop/mobile scene, navigation, sections and tests.
