@@ -65,8 +65,8 @@ function PortfolioPage() {
     <main>
       <section className="hero" id="home">
         <HeroScene />
-        <div className="hero-copy"><p className="hero-access"><span>&gt;</span> INITIALIZING PERSONAL_INTERFACE <span>v.01</span></p><h1>{portfolio.profile.name}</h1><p className="hero-identity">{portfolio.profile.identity}</p></div>
-        <div className="hero-bottom"><div className="coordinates">LOC: EARTH / SOL SYSTEM<br />STATUS: ALWAYS BUILDING</div><a className="explore-link" href="#experience">[ SCROLL TO EXPLORE ]<ArrowDown size={17} /></a><div className="hero-version">EST. 2026<br />PORTFOLIO_OS / 001</div></div>
+        <div className="hero-copy"><p className="hero-identity">{portfolio.profile.identity}</p></div>
+        <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience">[ SCROLL TO EXPLORE ]<ArrowDown size={17} /></a></div>
       </section>
       <Section id="experience" number="01" title="Experience" module="EXPERIENCE_LOG" sample>
         <div className="timeline">{portfolio.experience.map((entry) => <article className="timeline-entry" key={entry.company}><span className="timeline-node" /><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
