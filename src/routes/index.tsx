@@ -73,7 +73,7 @@ function PortfolioPage() {
       </section>
       <Section id="experience" title="Experience">
         <div className="character-layout">
-        <div className="entries">{portfolio.experience.map((entry) => <article className="entry" key={entry.company}><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
+        <div className="entries">{portfolio.experience.map((entry) => <article className="entry" key={entry.company}><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.url ? <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.company}</a> : entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
         <img className="section-character julian-character" src={julianCharacter.url} alt="Pixel-art Julian holding a Rubik’s cube" width={506} height={1264} />
         </div>
       </Section>
