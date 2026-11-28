@@ -6,7 +6,7 @@ import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 import walkerSprite from '@/assets/walker-sprite-sheet.png.asset.json';
 import julianCharacter from '@/assets/julian-bitfinding.png.asset.json';
-import clippyCharacter from '@/assets/clippy.png.asset.json';
+import { ClippyAgent } from '@/components/portfolio/clippy-agent';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -35,15 +35,6 @@ function PortfolioPage() {
   const [active, setActive] = useState('home');
   const [progress, setProgress] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [clippySays, setClippySays] = useState<string | null>(null);
-  const clippyTimer = useRef<number | undefined>(undefined);
-  const greetClippy = () => {
-    const lines = ['¡Hola! 👋', "It looks like you're building something.", 'Need a hand? 📎'];
-    setClippySays(lines[Math.floor(Math.random() * lines.length)] ?? '¡Hola! 👋');
-    window.clearTimeout(clippyTimer.current);
-    clippyTimer.current = window.setTimeout(() => setClippySays(null), 2600);
-  };
-  useEffect(() => () => window.clearTimeout(clippyTimer.current), []);
   useEffect(() => {
     const update = () => {
       setProgress(scrollProgress(window.scrollY, document.documentElement.scrollHeight, window.innerHeight));
@@ -114,6 +105,7 @@ function PortfolioPage() {
         </div>
       </Section>
     </main>
-    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><button type="button" className={`clippy-button ${clippySays ? 'greeting' : ''}`} aria-label="Say hello to Clippy" onClick={greetClippy}><img className="footer-clippy" src={clippyCharacter.url} alt="" aria-hidden="true" width={1108} height={1118} loading="lazy" />{clippySays && <span className="clippy-bubble" aria-hidden="true">{clippySays}</span>}</button><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
+    <ClippyAgent />
+    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
   </>;
 }
