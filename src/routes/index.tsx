@@ -79,7 +79,7 @@ function PortfolioPage() {
       <Section id="opensource" title={'Open source contributions\n\n'}>
         <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div></div><p className="description">{entry.description}</p></a>)}</div>
       </Section>
-      <Section id="projects" title="Selected projects">
+      <Section id="projects" title="My projects">
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
       </Section>
     </main>
