@@ -4,6 +4,7 @@ import { ArrowDown, ArrowUp, ArrowUpRight, Github, Mail, Menu, X } from 'lucide-
 import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
+import walkerSprite from '@/assets/walker-sprite-sheet.png.asset.json';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -64,6 +65,7 @@ function PortfolioPage() {
     <main>
       <section className="hero" id="home">
         <HeroScene />
+        <span className="walker" aria-hidden="true" style={{ backgroundImage: `url(${walkerSprite.url})` }} />
         <div className="hero-copy"><p className="hero-identity">{portfolio.profile.identity}</p></div>
         <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><span>Scroll down</span><ArrowDown size={17} /></a></div>
       </section>
