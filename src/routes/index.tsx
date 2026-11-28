@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useEffect, useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUp, ArrowUpRight, Award, Blocks, Check, GitBranch, Github, Mail, Menu, Network, Trophy, Wrench, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, ArrowUpRight, Github, Mail, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
@@ -58,7 +58,6 @@ function PortfolioPage() {
       </div>
     </header>
     <progress className="reading-progress" value={progress} max={1} aria-label="Page reading progress" />
-    <aside className="scroll-rail" aria-label="Section navigation">{sections.map((s) => <a key={s.id} href={`#${s.id}`} className={active === s.id ? 'active' : ''} title={s.label} aria-label={`Go to ${s.id}`} />)}</aside>
     <main>
       <section className="hero" id="home">
         <HeroScene />
@@ -66,25 +65,22 @@ function PortfolioPage() {
         <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><span>Scroll down</span><ArrowDown size={17} /></a></div>
       </section>
       <Section id="experience" title="Experience">
-        <div className="timeline">{portfolio.experience.map((entry) => <article className="timeline-entry" key={entry.company}><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
+        <div className="entries">{portfolio.experience.map((entry) => <article className="entry" key={entry.company}><div className="entry-top"><div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
       </Section>
       <Section id="education" title="Education">
-        {portfolio.education.map((entry) => <article className="education-entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}
+        <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
       </Section>
       <Section id="certificates" title="Certificates">
-        <div className="credential-grid">{portfolio.certificates.map((entry) => <article className="credential" key={entry.code}><Award className="credential-icon" size={25} /><h3>{entry.name}</h3><p>{entry.issuer}</p><div className="credential-bottom"><span>Issued {entry.date}</span><span><Check size={10} className="inline" /> Completed</span></div></article>)}</div>
+        <div className="entries">{portfolio.certificates.map((entry) => <article className="entry" key={entry.code}><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.issuer}</span></div><span className="period">{entry.date}</span></div></article>)}</div>
       </Section>
       <Section id="achievements" title="Achievements">
-        {portfolio.achievements.map((entry) => <article className="achievement" key={entry.title}><Trophy size={23} /><div><h3>{entry.title}</h3><p className="company">{entry.event}</p><p className="description">{entry.description}</p></div><span className="period">{entry.year}</span></article>)}
-      </Section>
-      <Section id="skills" title="Technical skills">
-        <div className="skills-grid">{portfolio.skills.map((group) => <article className="skill-group" key={group.category}><h3>{group.category}</h3><div className="skill-items">{group.items.map((item) => <span key={item}>{item}</span>)}</div></article>)}</div>
+        <div className="entries">{portfolio.achievements.map((entry) => <article className="entry" key={entry.title}><div className="entry-top"><div><h3>{entry.title}</h3><span className="company">{entry.event}</span></div><span className="period">{entry.year}</span></div><p className="description">{entry.description}</p></article>)}</div>
       </Section>
       <Section id="opensource" title="Open source">
-        {portfolio.opensource.map((entry) => <a className="repo" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><GitBranch size={22} /><div><h3>{entry.name}</h3><p className="description">{entry.description}</p><div className="repo-languages">{entry.languages.map((language) => <span key={language}>{language}</span>)}</div></div><ArrowUpRight size={17} /></a>)}
+        <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div></div><p className="description">{entry.description}</p></a>)}</div>
       </Section>
       <Section id="projects" title="Selected projects">
-        <div className="project-grid">{portfolio.projects.map((project) => <a href={project.url} target="_blank" rel="noopener noreferrer" className="project" key={project.name}><div className={`project-art ${project.visual}`}>{project.visual === 'dashboard' ? <Blocks /> : project.visual === 'chain' ? <Network /> : <Wrench />}</div><div className="project-body"><p className="project-type">{project.type}</p><div className="project-title"><h3>{project.name}</h3><ArrowUpRight size={16} /></div><p className="description">{project.description}</p><Tags items={project.technologies} /></div></a>)}</div>
+        <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
       </Section>
     </main>
     <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div><div className="footer-end"><span>© 2026 {portfolio.profile.name}</span></div></footer>
