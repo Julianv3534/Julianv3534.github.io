@@ -88,6 +88,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .julian-character { width: 88px; height: 220px; image-rendering: pixelated; }
 .entry-link { display: block; transition: color 150ms; }
 .entry-link:hover { color: var(--primary); }
+#contact .entry-link { width: fit-content; padding-bottom: 0; }
+#contact .entries { display: grid; gap: 42px; }
 .entry-top { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
 .entry h3 { font-size: 18px; font-weight: 500; margin: 0 0 8px; }
 .company { color: var(--primary); font-size: 12px; }
