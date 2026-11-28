@@ -11,3 +11,4 @@
 - [x] Add sprite-sheet walking machinery with placeholder pixel figure.
 - [x] Place the uploaded Julian character beside Experience and Clippy beside Education; verify desktop and mobile.
 - [x] Replace the static footer Clippy with the animated clippyjs agent, peeking beside Contact and moving to its center when touched.
+- [x] Shrink Contact link tap areas to their text so Clippy stays tappable.
