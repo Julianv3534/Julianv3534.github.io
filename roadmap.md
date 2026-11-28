@@ -13,3 +13,5 @@
 - [x] Replace the static footer Clippy with the animated clippyjs agent, peeking beside Contact and moving to its center when touched.
 - [x] Shrink Contact link tap areas to their text so Clippy stays tappable.
 - [x] Remove the clippyjs agent and restore the small Clippy photo as a footer Easter egg.
+- [x] Copy the existing repository’s spec and wireframe into this project.
+- [ ] Rename the old repository on GitHub, then rename the Lovable repository to retro-portfolio (waits on Julian’s GitHub rename).
