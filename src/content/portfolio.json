@@ -1,5 +1,5 @@
 {
-  "profile": {"name":"JULIAN V.","identity":"Developer. Builder. Problem solver.","email":"hello@example.com","github":"https://github.com/Julianv3534"},
+  "profile": {"name":"JULIAN V.","identity":"Developer. Builder. Problem solver.","email":"julianv3534@gmail.com","github":"https://github.com/Julianv3534","twitter":"https://x.com/Julo_vazquez"},
   "experience":[
     {"company":"Atlas Labs","role":"Full-stack Developer","period":"2024 — PRESENT","summary":"Building thoughtful digital products from the first idea to the final deployment.","details":["Developed accessible, high-performance web applications.","Connected product interfaces with reliable APIs and data systems."],"technologies":["TypeScript","React","Node.js","PostgreSQL"]},
     {"company":"Independent","role":"Software Developer","period":"2022 — 2024","summary":"Turning complex problems into simple, useful software.","details":["Delivered end-to-end applications for small teams.","Explored blockchain systems, security and creative coding."],"technologies":["JavaScript","Python","Solidity","Git"]}

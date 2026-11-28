@@ -1,7 +1,7 @@
 import raw from './portfolio.json';
 export type Experience = { company: string; role: string; period: string; summary: string; details: string[]; technologies: string[] };
 export type Portfolio = {
-  profile: { name: string; identity: string; email: string; github: string };
+  profile: { name: string; identity: string; email: string; github: string; twitter: string };
   experience: Experience[];
   education: { institution: string; degree: string; period: string; status: string; areas: string[] }[];
   certificates: { name: string; issuer: string; date: string; code: string }[];
