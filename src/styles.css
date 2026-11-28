@@ -102,8 +102,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .footer h2 { margin: 0 0 12px; font-size: 26px; font-weight: 500; }
 .footer-email { color: var(--primary); font-size: 12px; }
 .footer-social { display: flex; align-items: center; gap: 16px; }
-.footer-clippy { width: 42px; height: 43px; object-fit: contain; image-rendering: pixelated; opacity: 0.4; transition: opacity 200ms; }
+.footer-clippy { width: 42px; height: 43px; object-fit: contain; image-rendering: pixelated; opacity: 0.4; transition: opacity 200ms; transform-origin: 50% 85%; }
 .footer-clippy:hover { opacity: 0.8; }
+.clippy-button { position: relative; display: inline-flex; padding: 0; border: 0; background: none; cursor: pointer; line-height: 0; }
+.clippy-button.greeting .footer-clippy { opacity: 0.9; animation: clippy-wave 600ms ease-in-out; }
+.clippy-bubble { position: absolute; bottom: calc(100% + 12px); left: 50%; transform: translateX(-50%); background: var(--background); border: 1px solid var(--border); color: var(--primary); font-size: 11px; line-height: 1.4; padding: 7px 11px; border-radius: 8px; white-space: nowrap; animation: reveal 200ms ease both; }
+.clippy-bubble::after { content: ''; position: absolute; top: 100%; left: 50%; transform: translateX(-50%); border: 5px solid transparent; border-top-color: var(--border); }
+@keyframes clippy-wave { 0%, 100% { transform: rotate(0deg); } 25% { transform: rotate(-10deg); } 50% { transform: rotate(8deg); } 75% { transform: rotate(-6deg); } }
 .reveal { animation: reveal 600ms ease both; }
 @keyframes descend { 50% { transform: translateY(5px); } }
 @keyframes reveal { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
@@ -127,7 +132,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
    .character-layout { padding-right: 0; min-height: 0; }
    .section-character { position: static; display: block; margin: 28px 0 0 auto; }
    .julian-character { width: 72px; height: 180px; }
-  .footer { padding: 40px 24px 25px; } .footer-clippy { display: none; }
+  .footer { padding: 40px 24px 25px; } .clippy-button { display: none; }
   .contact-row { align-items: start; flex-direction: column; } .footer h2 { font-size: 23px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
