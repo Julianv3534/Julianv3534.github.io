@@ -81,10 +81,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section + .section { border-top: 1px solid var(--border); }
 .section-heading { display: flex; align-items: center; gap: 20px; margin-bottom: 42px; }
 .section h2 { font-size: 32px; font-weight: 500; margin: 0; color: var(--foreground); }
-.timeline { margin-left: 6px; border-left: 1px solid var(--secondary); }
-.timeline-entry { position: relative; padding-left: 36px; padding-bottom: 50px; }
+.timeline-entry { padding-bottom: 50px; }
 .timeline-entry:last-child { padding-bottom: 0; }
-.timeline-node { position: absolute; top: 5px; left: -4px; width: 7px; height: 7px; border: 1px solid var(--primary); background: var(--background); box-shadow: var(--glow); }
 .entry-top { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
 .entry-top h3, .education-entry h3 { font-size: 18px; font-weight: 500; margin: 0 0 8px; }
 .company { color: var(--primary); font-size: 12px; }
@@ -157,7 +155,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .section { padding: 56px 24px; } .section h2 { font-size: 25px; }
   .section-heading { gap: 13px; margin-bottom: 30px; }
   .entry-top { flex-direction: column; gap: 10px; }
-  .timeline-entry { padding-left: 24px; } .entry-top h3 { font-size: 16px; }
+  .entry-top h3 { font-size: 16px; }
   .credential-grid, .project-grid { grid-template-columns: 1fr; } .credential { min-height: 165px; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 20px; }
   .skill-items { font-size: 11px; gap: 7px 12px; } .achievement { grid-template-columns: 25px 1fr; gap: 13px; }
