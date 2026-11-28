@@ -35,3 +35,4 @@ use the editor.
 - Load vanilla Three.js dynamically after hydration and dispose its scene lifecycle; WebGL failures must retain a reference-image fallback and usable content.
 - Use global CSS semantic tokens for the portfolio theme and scene colors; shared controls use the existing Button component.
 - Keep the portfolio static and service-free; no authentication, database, analytics or live repository calls are required.
+- Anchor section character art in a reserved side gutter on desktop and normal flow on mobile to keep résumé text unobstructed.
