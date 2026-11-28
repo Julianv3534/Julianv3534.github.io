@@ -10,7 +10,7 @@ describe('Portfolio navigation and content rules', () => {
     expect(portfolio.experience[0]).toMatchObject({ company: 'Bitfinding', role: 'Blockchain Security Analyst Trainee', period: 'JAN 2026 — JUN 2026' });
   });
   it('links the Bitfinding experience entry to its website', () => {
-    expect(portfolio.experience[0].url).toBe('https://bitfinding.com/');
+    expect(portfolio.experience[0]?.url).toBe('https://bitfinding.com/');
   });
   it('uses the real education and certificates from Julian’s CV', () => {
     expect(portfolio.education[0]).toMatchObject({ institution: 'Universidad Argentina de la Empresa (UADE)', period: 'MAR 2023 — FEB 2028' });
