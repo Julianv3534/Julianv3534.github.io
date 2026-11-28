@@ -51,7 +51,6 @@ function PortfolioPage() {
   return <>
     <header className="site-header">
       <div className="nav-shell">
-        <a href="#home" className="logo" aria-label="Julian V. home"><span className="logo-mark" /></a>
         <nav id="portfolio-nav" aria-label="Main navigation" className={`nav-links ${menuOpen ? 'open' : ''}`}>
           {sections.map((section) => <a key={section.id} href={`#${section.id}`} className={active === section.id ? 'active' : ''} aria-current={active === section.id ? 'location' : undefined} onClick={() => setMenuOpen(false)}>{section.label}</a>)}
         </nav>
