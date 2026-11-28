@@ -1,6 +1,6 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { useEffect, useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUp, ArrowUpRight, Github, Mail, Menu, Twitter, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, ArrowUpRight, Github, Mail, Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
@@ -24,6 +24,9 @@ function Section({ id, title, children }: { id: string; title: string; children:
     <div className="section-heading"><h2>{title}</h2></div>
     {children}
   </section>;
+}
+function XIcon() {
+  return <svg viewBox="0 0 24 24" width={24} height={24} fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>;
 }
 function PortfolioPage() {
   const [active, setActive] = useState('home');
@@ -83,6 +86,6 @@ function PortfolioPage() {
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
       </Section>
     </main>
-    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter" title="Twitter"><Twitter /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
+    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
   </>;
 }
