@@ -87,6 +87,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section-character { position: absolute; right: 0; top: 48px; object-fit: contain; }
 .julian-character { width: 88px; height: 220px; image-rendering: pixelated; }
 .entry-link { display: block; transition: color 150ms; }
+.entry-heading { display: block; transition: color 150ms; }
+.entry-heading:hover h3, .entry-heading:focus-visible h3 { color: var(--primary); }
 .entry-link:hover { color: var(--primary); }
 #contact .entry-link { width: fit-content; padding-bottom: 0; }
 #contact .entries { display: grid; gap: 42px; }
