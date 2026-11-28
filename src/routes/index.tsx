@@ -78,10 +78,7 @@ function PortfolioPage() {
         </div>
       </Section>
       <Section id="education" title="Education">
-        <div className="character-layout">
         <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
-        <img className="section-character clippy-character" src={clippyCharacter.url} alt="Clippy with a yellow notepad" width={1108} height={1118} loading="lazy" />
-        </div>
       </Section>
       <Section id="certificates" title="Certificates">
         <div className="entries">{portfolio.certificates.map((entry) => {
@@ -108,6 +105,6 @@ function PortfolioPage() {
         </div>
       </Section>
     </main>
-    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
+    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><img className="footer-clippy" src={clippyCharacter.url} alt="" aria-hidden="true" width={1108} height={1118} loading="lazy" /><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
   </>;
 }
