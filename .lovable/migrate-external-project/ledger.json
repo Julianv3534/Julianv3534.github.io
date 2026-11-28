@@ -1,0 +1,53 @@
+{
+  "source": "github:Julianv3534/retro-portfolio",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Design specification only; no application code",
+      "outcome": "Build portfolio from specification in existing TanStack project",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "assets",
+      "source": "media/hero-reference-wireframe.png",
+      "outcome": "Reference and WebGL fallback",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "schema, records, auth, authorization, providers, endpoints, webhooks, schedules, secrets",
+      "source": "Specification explicitly requests no backend or services",
+      "outcome": "Not applicable",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "content",
+      "source": "Specification explicitly requests placeholders",
+      "outcome": "Typed placeholder portfolio data",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "cutover",
+      "source": "Hosting explicitly deferred",
+      "outcome": "No source repository push or hosting changes",
+      "status": "deferred",
+      "next_action": "User selects hosting later"
+    },
+    {
+      "capability": "verification",
+      "source": "Desktop and mobile acceptance criteria",
+      "outcome": "Verify scene, navigation and all sections",
+      "status": "verified",
+      "next_action": null
+    }
+  ],
+  "notes": [
+    "Repository contains only a specification and reference PNG; no website capture or source interaction comparison is possible.",
+    "All r\u00e9sum\u00e9 and non-repository project content is sample data as specified.",
+    "Build OK, 4 tests passed, desktop and fresh mobile browser checks passed with no runtime errors.",
+    "No GitHub write connection is available; changes are implemented in Lovable only."
+  ]
+}
