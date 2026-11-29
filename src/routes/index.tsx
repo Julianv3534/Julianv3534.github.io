@@ -6,7 +6,8 @@ import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 import walkerSprite from '@/assets/walker-sprite-sheet.png';
 import julianCharacter from '@/assets/julian-bitfinding.png';
-import julianStudying from '@/assets/julian-studying.png';
+import julianWizardStudy from '@/assets/julian-wizard-study.png';
+import julianDetective from '@/assets/julian-detective.png';
 import clippyCharacter from '@/assets/clippy.png';
 
 export const Route = createFileRoute('/')({
@@ -81,7 +82,7 @@ function PortfolioPage() {
       <Section id="education" title="Education">
         <div className="character-layout">
         <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
-        <img className="section-character studying-character" src={julianStudying} alt="Pixel-art Julian studying at a school desk" width={1098} height={1323} />
+        <img className="section-character wizard-character" src={julianWizardStudy} alt="Pixel-art Julian studying by candlelight with a quill" width={1302} height={1192} />
         </div>
       </Section>
       <Section id="certificates" title="Certificates">
@@ -102,10 +103,13 @@ function PortfolioPage() {
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
       </Section>
       <Section id="contact" title="Contact">
+        <div className="character-layout contact-layout">
         <div className="entries">
           <a className="entry entry-link" href={`mailto:${portfolio.profile.email}`}><div className="entry-top"><div><h3>Email</h3><span className="company">{portfolio.profile.email}</span></div></div></a>
           <a className="entry entry-link" href={portfolio.profile.github} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>GitHub</h3><span className="company">{portfolio.profile.github.replace('https://', '')}</span></div></div></a>
           <a className="entry entry-link" href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>X</h3><span className="company">{portfolio.profile.twitter.replace('https://', '')}</span></div></div></a>
+        </div>
+        <img className="section-character detective-character" src={julianDetective} alt="Pixel-art Julian as a detective at a desk with a laptop and a ringing phone" width={1297} height={1193} />
         </div>
       </Section>
     </main>
