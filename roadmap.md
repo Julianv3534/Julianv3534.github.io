@@ -19,3 +19,4 @@
 - [x] Replace the four CDN image pointers with directly imported PNG files in src/assets and verify image loading.
 - [x] Place the uploaded studying character beside Education, like the Bitfinding one; verify desktop and mobile.
 - [x] Swap Education's studying art for the wizard image and place the detective beside Contact; verify desktop and mobile.
+- [x] Add achievements, certificate, projects and open-source characters beside their sections.
