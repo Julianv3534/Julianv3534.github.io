@@ -36,3 +36,4 @@ use the editor.
 - Use global CSS semantic tokens for the portfolio theme and scene colors; shared controls use the existing Button component.
 - Keep the portfolio static and service-free; no authentication, database, analytics or live repository calls are required.
 - Anchor section character art in a reserved side gutter on desktop and normal flow on mobile to keep résumé text unobstructed.
+- Keep portfolio images as directly imported binary files in src/assets, not CDN JSON pointers, so repository clones include the artwork.

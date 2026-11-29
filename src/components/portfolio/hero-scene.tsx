@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import fallback from '@/assets/hero-reference-wireframe.png.asset.json';
+import fallback from '@/assets/hero-reference-wireframe.png';
 
 export function HeroScene() {
   const host = useRef<HTMLDivElement>(null);
@@ -15,7 +15,7 @@ export function HeroScene() {
     return () => { cancelled = true; dispose?.(); };
   }, []);
   return <div className="hero-world" aria-hidden="true">
-    <img className="hero-fallback" src={fallback.url} alt="" />
+    <img className="hero-fallback" src={fallback} alt="" />
     <div ref={host} className={`hero-canvas ${failed ? 'scene-failed' : ''}`} />
     <div className="hero-shade" />
   </div>;
