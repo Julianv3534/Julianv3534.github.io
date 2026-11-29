@@ -17,3 +17,4 @@
 - [ ] Rename the old repository on GitHub, then rename the Lovable repository to retro-portfolio (waits on Julian’s GitHub rename).
 - [x] Create a short portfolio README for delivery through the connected GitHub sync.
 - [x] Replace the four CDN image pointers with directly imported PNG files in src/assets and verify image loading.
+- [x] Place the uploaded studying character beside Education, like the Bitfinding one; verify desktop and mobile.
