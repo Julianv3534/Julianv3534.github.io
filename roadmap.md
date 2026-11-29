@@ -20,3 +20,7 @@
 - [x] Place the uploaded studying character beside Education, like the Bitfinding one; verify desktop and mobile.
 - [x] Swap Education's studying art for the wizard image and place the detective beside Contact; verify desktop and mobile.
 - [x] Add achievements, certificate, projects and open-source characters beside their sections.
+- [x] Configure static prerendering and repository-aware asset paths for GitHub Pages.
+- [x] Add and validate the main-branch GitHub Pages deployment workflow.
+- [x] Verify the production configuration, Pages fallback, local assets and clean automatic build without a deployed backend.
+- [x] Document local static builds and GitHub Pages deployment in the README.
