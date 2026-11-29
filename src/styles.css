@@ -81,7 +81,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section + .section { border-top: 1px solid var(--border); }
 .section-heading { display: flex; align-items: center; gap: 20px; margin-bottom: 42px; }
 .section h2 { font-size: 32px; font-weight: 500; margin: 0; color: var(--foreground); }
-.entry { padding-bottom: 50px; }
+.entry { padding-bottom: 50px; display: flex; flex-direction: column; }
+.entry-top { display: contents; }
+.entry .period { order: 1; margin-top: 6px; }
+.entry .tags { order: 2; }
 .entry:last-child { padding-bottom: 0; }
 .character-layout { position: relative; padding-right: 170px; min-height: 200px; }
 .section-character { position: absolute; right: 0; top: 48px; object-fit: contain; }
@@ -91,13 +94,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .certificate-character { width: 140px; height: 172px; }
 .wide-character { width: 170px; height: 114px; }
 .contact-layout { padding-right: 210px; }
-.entry-link { display: block; transition: color 150ms; }
+.entry-link { display: flex; transition: color 150ms; }
 .entry-heading { display: block; transition: color 150ms; }
 .entry-heading:hover h3, .entry-heading:focus-visible h3 { color: var(--primary); }
 .entry-link:hover { color: var(--primary); }
 #contact .entry-link { width: fit-content; padding-bottom: 0; }
 #contact .entries { display: grid; gap: 42px; }
-.entry-top { display: flex; align-items: start; justify-content: space-between; gap: 20px; }
 .entry h3 { font-size: 18px; font-weight: 500; margin: 0 0 8px; }
 .company { color: var(--primary); font-size: 12px; }
 .period { font-size: 10px; color: var(--muted-foreground); white-space: nowrap; line-height: 2; }
@@ -130,7 +132,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .hero-bottom { left: 20px; right: 20px; bottom: 30px; justify-content: center; }
   .section { padding: 56px 24px; } .section h2 { font-size: 25px; }
   .section-heading { gap: 13px; margin-bottom: 30px; }
-  .entry-top { flex-direction: column; gap: 10px; }
   .entry h3 { font-size: 16px; }
   .entry { padding-bottom: 38px; }
    .character-layout { padding-right: 0; min-height: 0; }
