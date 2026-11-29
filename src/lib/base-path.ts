@@ -1,7 +1,7 @@
 export function normalizeBasePath(value: string | undefined): string {
   const trimmed = value?.trim();
-  if (!trimmed || trimmed === '/') return '/';
+  if (!trimmed || trimmed === "/") return "/";
 
-  const withLeadingSlash = trimmed.startsWith('/') ? trimmed : `/${trimmed}`;
-  return `${withLeadingSlash.replace(/\/+$/, '')}/`;
+  const withLeadingSlash = trimmed.startsWith("/") ? trimmed : `/${trimmed}`;
+  return `${withLeadingSlash.replace(/\/+$/, "")}/`;
 }
