@@ -8,11 +8,16 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import { normalizeBasePath } from "./src/lib/base-path";
+
+const basePath = normalizeBasePath(process.env["VITE_BASE_PATH"]);
 
 export default defineConfig({
+  vite: { base: basePath },
   tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
+    // The server bundle is used only to render static HTML during the build.
     server: { entry: "server" },
+    pages: [{ path: "/" }],
+    prerender: { enabled: true, autoStaticPathsDiscovery: false },
   },
 });

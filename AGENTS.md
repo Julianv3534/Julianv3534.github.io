@@ -30,7 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Portfolio architecture
-- Preserve the existing TanStack Start routing and pinned framework versions; the source is a design specification rather than a runnable SPA.
+- Use TanStack Start only at build time to prerender the single portfolio route; deploy dist/client as static files with no production server.
 - Keep editable portfolio content in typed JSON under src/content; sections must not hardcode résumé entries.
 - Load vanilla Three.js dynamically after hydration and dispose its scene lifecycle; WebGL failures must retain a reference-image fallback and usable content.
 - Use global CSS semantic tokens for the portfolio theme and scene colors; shared controls use the existing Button component.
