@@ -86,6 +86,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .character-layout { position: relative; padding-right: 170px; min-height: 200px; }
 .section-character { position: absolute; right: 0; top: 48px; object-fit: contain; }
 .julian-character { width: 88px; height: 220px; image-rendering: pixelated; }
+.studying-character { width: 150px; height: 181px; }
 .entry-link { display: block; transition: color 150ms; }
 .entry-heading { display: block; transition: color 150ms; }
 .entry-heading:hover h3, .entry-heading:focus-visible h3 { color: var(--primary); }
@@ -131,6 +132,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
    .character-layout { padding-right: 0; min-height: 0; }
    .section-character { position: static; display: block; margin: 28px 0 0 auto; }
    .julian-character { width: 72px; height: 180px; }
+   .studying-character { width: 118px; height: 142px; }
   .footer { padding: 40px 24px 25px; }
   .contact-row { align-items: start; flex-direction: column; } .footer h2 { font-size: 23px; }
   .footer-clippy { display: none; }
