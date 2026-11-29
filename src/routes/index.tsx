@@ -6,6 +6,7 @@ import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
 import walkerSprite from '@/assets/walker-sprite-sheet.png';
 import julianCharacter from '@/assets/julian-bitfinding.png';
+import julianStudying from '@/assets/julian-studying.png';
 import clippyCharacter from '@/assets/clippy.png';
 
 export const Route = createFileRoute('/')({
@@ -78,7 +79,10 @@ function PortfolioPage() {
         </div>
       </Section>
       <Section id="education" title="Education">
+        <div className="character-layout">
         <div className="entries">{portfolio.education.map((entry) => <article className="entry" key={entry.institution}><div className="entry-top"><div><h3>{entry.degree}</h3><span className="company">{entry.institution}</span></div><span className="period">{entry.period} / {entry.status}</span></div><Tags items={entry.areas} /></article>)}</div>
+        <img className="section-character studying-character" src={julianStudying} alt="Pixel-art Julian studying at a school desk" width={1098} height={1323} />
+        </div>
       </Section>
       <Section id="certificates" title="Certificates">
         <div className="entries">{portfolio.certificates.map((entry) => {
