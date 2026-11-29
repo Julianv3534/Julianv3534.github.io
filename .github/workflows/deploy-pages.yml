@@ -35,12 +35,12 @@ jobs:
       - name: Build static site
         run: bun run build
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_BASE_PATH: /
 
       - name: Prepare Pages files
         run: bun run pages:prepare
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_BASE_PATH: /
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
