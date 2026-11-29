@@ -8,6 +8,10 @@ import walkerSprite from '@/assets/walker-sprite-sheet.png';
 import julianCharacter from '@/assets/julian-bitfinding.png';
 import julianWizardStudy from '@/assets/julian-wizard-study.png';
 import julianDetective from '@/assets/julian-detective.png';
+import julianAchievements from '@/assets/julian-achievements.png';
+import julianCertificate from '@/assets/julian-certificate.png';
+import julianProjects from '@/assets/julian-projects.png';
+import julianOpenSource from '@/assets/julian-open-source.png';
 import clippyCharacter from '@/assets/clippy.png';
 
 export const Route = createFileRoute('/')({
@@ -86,21 +90,33 @@ function PortfolioPage() {
         </div>
       </Section>
       <Section id="certificates" title="Certificates">
+        <div className="character-layout">
         <div className="entries">{portfolio.certificates.map((entry) => {
           const content = <><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.issuer}</span></div><span className="period">{entry.date}</span></div></>;
           return entry.url
             ? <a className="entry entry-link" key={entry.code} href={entry.url} target="_blank" rel="noopener noreferrer">{content}</a>
             : <article className="entry" key={entry.code}>{content}</article>;
         })}</div>
+        <img className="section-character certificate-character" src={julianCertificate} alt="Pixel-art Julian holding a certificate" width={1122} height={1376} />
+        </div>
       </Section>
       <Section id="achievements" title="Achievements">
+        <div className="character-layout">
         <div className="entries">{portfolio.achievements.map((entry) => <a className="entry entry-link" key={entry.title} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.title}</h3><span className="company">{entry.event}</span></div><span className="period">{entry.year}</span></div><p className="description">{entry.description}</p></a>)}</div>
+        <img className="section-character wide-character" src={julianAchievements} alt="Pixel-art Julian celebrating an achievement" width={1514} height={1015} />
+        </div>
       </Section>
       <Section id="opensource" title={'Open source contributions\n\n'}>
+        <div className="character-layout">
         <div className="entries">{portfolio.opensource.map((entry) => <a className="entry entry-link" key={entry.name} href={entry.url} target="_blank" rel="noopener noreferrer"><div className="entry-top"><div><h3>{entry.name}</h3><span className="company">{entry.languages.join(' · ')}</span></div><span className="period">{entry.period}</span></div><p className="description">{entry.description}</p></a>)}</div>
+        <img className="section-character wide-character" src={julianOpenSource} alt="Pixel-art Julian contributing to open source" width={1522} height={1024} />
+        </div>
       </Section>
       <Section id="projects" title="My projects">
+        <div className="character-layout">
         <div className="entries">{portfolio.projects.map((project) => <a className="entry entry-link" href={project.url} target="_blank" rel="noopener noreferrer" key={project.name}><div className="entry-top"><div><h3>{project.name}</h3><span className="company">{project.type}</span></div></div><p className="description">{project.description}</p><Tags items={project.technologies} /></a>)}</div>
+        <img className="section-character certificate-character" src={julianProjects} alt="Pixel-art Julian working on his projects" width={1086} height={1383} />
+        </div>
       </Section>
       <Section id="contact" title="Contact">
         <div className="character-layout contact-layout">

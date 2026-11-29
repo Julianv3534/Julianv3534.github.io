@@ -88,6 +88,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .julian-character { width: 88px; height: 220px; image-rendering: pixelated; }
 .wizard-character { width: 158px; height: 145px; }
 .detective-character { width: 170px; height: 156px; }
+.certificate-character { width: 140px; height: 172px; }
+.wide-character { width: 170px; height: 114px; }
 .contact-layout { padding-right: 210px; }
 .entry-link { display: block; transition: color 150ms; }
 .entry-heading { display: block; transition: color 150ms; }
@@ -136,6 +138,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
    .julian-character { width: 72px; height: 180px; }
    .wizard-character { width: 132px; height: 121px; }
    .detective-character { width: 140px; height: 129px; }
+   .certificate-character { width: 112px; height: 138px; }
+   .wide-character { width: 140px; height: 94px; }
   .footer { padding: 40px 24px 25px; }
   .contact-row { align-items: start; flex-direction: column; } .footer h2 { font-size: 23px; }
   .footer-clippy { display: none; }
