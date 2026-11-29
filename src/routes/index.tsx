@@ -4,9 +4,9 @@ import { ArrowDown, ArrowUp, ArrowUpRight, Github, Mail, Menu, X } from 'lucide-
 import { Button } from '@/components/ui/button';
 import { HeroScene } from '@/components/portfolio/hero-scene';
 import { portfolio, sections, scrollProgress } from '@/content/portfolio';
-import walkerSprite from '@/assets/walker-sprite-sheet.png.asset.json';
-import julianCharacter from '@/assets/julian-bitfinding.png.asset.json';
-import clippyCharacter from '@/assets/clippy.png.asset.json';
+import walkerSprite from '@/assets/walker-sprite-sheet.png';
+import julianCharacter from '@/assets/julian-bitfinding.png';
+import clippyCharacter from '@/assets/clippy.png';
 
 export const Route = createFileRoute('/')({
   head: () => ({ meta: [
@@ -67,14 +67,14 @@ function PortfolioPage() {
     <main>
       <section className="hero" id="home">
         <HeroScene />
-        <span className="walker" aria-hidden="true" style={{ backgroundImage: `url(${walkerSprite.url})` }} />
+        <span className="walker" aria-hidden="true" style={{ backgroundImage: `url(${walkerSprite})` }} />
         <div className="hero-copy"><p className="hero-identity">{portfolio.profile.identity}</p></div>
         <div className="hero-bottom"><a className="explore-link mx-auto" href="#experience" aria-label="Explore experience"><span>Scroll down</span><ArrowDown size={17} /></a></div>
       </section>
       <Section id="experience" title="Experience">
         <div className="character-layout">
         <div className="entries">{portfolio.experience.map((entry) => <article className="entry" key={entry.company}><div className="entry-top">{entry.url ? <a className="entry-heading" href={entry.url} target="_blank" rel="noopener noreferrer"><h3>{entry.role}</h3><span className="company">{entry.company}</span></a> : <div><h3>{entry.role}</h3><span className="company">{entry.company}</span></div>}<span className="period">{entry.period}</span></div><p className="description">{entry.summary}</p><ul className="details">{entry.details.map((detail) => <li key={detail}>{detail}</li>)}</ul><Tags items={entry.technologies} /></article>)}</div>
-        <img className="section-character julian-character" src={julianCharacter.url} alt="Pixel-art Julian holding a Rubik’s cube" width={506} height={1264} />
+        <img className="section-character julian-character" src={julianCharacter} alt="Pixel-art Julian holding a Rubik’s cube" width={506} height={1264} />
         </div>
       </Section>
       <Section id="education" title="Education">
@@ -105,6 +105,6 @@ function PortfolioPage() {
         </div>
       </Section>
     </main>
-    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><img className="footer-clippy" src={clippyCharacter.url} alt="" aria-hidden="true" /><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
+    <footer className="footer"><div className="contact-row"><div><h2>Let’s build something.</h2><a className="footer-email" href={`mailto:${portfolio.profile.email}`}>{portfolio.profile.email} <ArrowUpRight className="inline" size={13} /></a></div><img className="footer-clippy" src={clippyCharacter} alt="" aria-hidden="true" /><div className="footer-social"><Button asChild variant="outline" size="icon"><a href={portfolio.profile.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><Github /></a></Button><Button asChild variant="outline" size="icon"><a href={portfolio.profile.twitter} target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><XIcon /></a></Button><Button asChild variant="outline" size="icon"><a href={`mailto:${portfolio.profile.email}`} aria-label="Email Julian" title="Email"><Mail /></a></Button><Button asChild variant="ghost" size="icon"><a href="#home" aria-label="Return to top" title="Return to top"><ArrowUp /></a></Button></div></div></footer>
   </>;
 }
