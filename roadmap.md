@@ -24,3 +24,4 @@
 - [x] Add and validate the main-branch GitHub Pages deployment workflow.
 - [x] Verify the production configuration, Pages fallback, local assets and clean automatic build without a deployed backend.
 - [x] Document local static builds and GitHub Pages deployment in the README.
+- [x] Use the neon green "J" mark as the site favicon and remove the default icon.
